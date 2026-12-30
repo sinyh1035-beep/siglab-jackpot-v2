@@ -1,1 +1,30 @@
-{"updated":"2026-12-30 00:19:22","count":0,"version":"v2.0","season":2,"algo_name":"SIGVIEW 시즌2 v2.0","algo_desc":"시즌1 5중 곱셈 + 4차함수 c자리 자동 검출 = 6중","kospi_3y_return":92.5,"summary":{"five_stars":0,"four_stars":0,"three_stars":0,"sss_grade":0,"ss_grade":0,"s_grade":0},"data":{}}
+{
+  "version": "2.0",
+  "season": 2,
+  "algo_version": "2.1",
+  "generated_at": "2026-12-31T08:37:00.865359+09:00",
+  "n_scanned": 91,
+  "n_matched": 0,
+  "foreign_data": {
+    "source": "NAVER mobile API",
+    "total_codes_tracked": 91,
+    "fetch_success_today": 91,
+    "new_records_today": 455
+  },
+  "algorithm": {
+    "name": "SIGVIEW 시즌2 v2.1",
+    "description": "자동 종목 빌더 (시총 1조+ cyclical) + 4차함수 + 외인 매집"
+  },
+  "summary": {
+    "five_stars": 0,
+    "four_stars": 0,
+    "three_stars": 0,
+    "stealth_accumulation": 0,
+    "quiet_accumulation": 0,
+    "likely_accumulation": 0,
+    "early_breakout": 0,
+    "china_plays": 0
+  },
+  "stocks": [],
+  "disclaimer": "4차함수 패턴 매칭 + NAVER 외인 보유율 분석. 투자 권유 X."
+}
